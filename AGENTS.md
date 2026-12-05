@@ -24,6 +24,8 @@ Start sessions in `~/GitHub/peterkinget-website/` (its `CLAUDE.md` links here).
 - Build only through `./publish.sh` (it pins the base URL, time zone and
   checks). Do not run `hugo build` without `--destination`: `config.yml` has
   `publishDir: docs` with the test-site base URL.
+- Preview with `../bin/hugo server -M` (render to memory). Without `-M` the
+  server writes localhost URLs into `docs/`.
 - File names are case-sensitive on GitHub but not on macOS. Never create a
   file whose name differs only in case from an existing one (`TODO.md` vs
   `todo.md`): on the Mac it silently overwrites.

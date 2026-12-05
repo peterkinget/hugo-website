@@ -31,8 +31,12 @@ Preview locally, with drafts:
 
 ```
 cd ~/GitHub/peterkinget-website/edit
-../bin/hugo server -D          # open http://localhost:1313/ ; Ctrl-C to stop
+../bin/hugo server -M -D       # open http://localhost:1313/hugo-website/ ; Ctrl-C to stop
 ```
+
+Always keep `-M` (render to memory): without it the server writes its
+localhost version into `docs/`, the test site. If that happens, `./publish.sh`
+rebuilds `docs/` correctly.
 
 File and folder names are case-sensitive on GitHub but not on the Mac:
 `Photo.JPG` and `photo.jpg` are the same file locally, different online.
