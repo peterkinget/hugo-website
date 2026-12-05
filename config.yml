@@ -65,6 +65,8 @@ params:
     DateFormat: "January 2006"
     defaultTheme: light
     hideFooter: false
+    # Footer copyright years; update the end year when content changes
+    copyrightYears: "2022–2026"
 #     footer:
 #       # Set this to true if you want to hide the copyright text
 #       hideCopyright: true
