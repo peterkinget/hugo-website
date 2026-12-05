@@ -27,6 +27,15 @@ ln -s "$HOME/Library/Mobile Documents/com~apple~CloudDocs/BOX/Websites/website_t
     (check overlap with the existing CERN/LHC/ATLAS post)
   - IEEE Spectrum: "Nanoscale Chip Design Enables Future 'Internet of Things'"
 
+## Fixes (found 2026-12-05; listed in `scripts/known_issues.txt`)
+
+- [ ] Favicons missing on every page (`favicon.ico`, `favicon-16x16.png`,
+      `favicon-32x32.png`, `apple-touch-icon.png` return 404). Add them to
+      `static/`, or point `params.assets` in `config.yml` at existing images.
+- [ ] `why_analog` links to `images/kinget_connecting_bits_to_life_2011.pdf`,
+      which is not in the repo (404 on the live site). Add the PDF to
+      `static/why_analog/images/` or remove the link.
+
 ## Housekeeping
 
 - [ ] Finish the move out of iCloud (see `AGENTS.md`).
