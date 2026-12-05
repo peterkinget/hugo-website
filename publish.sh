@@ -43,10 +43,10 @@ print "\n== 3. Building the test site into docs/"
 $HUGO build --quiet --baseURL $TEST_URL --destination docs --cleanDestinationDir
 
 print "\n== 4. What changed"
-print "-- ../publish (the live site):"
+print -r -- "-- ../publish (the live site):"
 git -C $PUBLISH status --short | head -20
 print "   $(git -C $PUBLISH status --short | wc -l | tr -d ' ') file(s) changed"
-print "-- edit/ (source and test site):"
+print -r -- "-- edit/ (source and test site):"
 git status --short | grep -v '^.. docs/' | head -20
-print "   docs/: $(git status --short docs | wc -l | tr -d ' ') file(s) changed"
+print "   docs/: $(git status --short --untracked-files=all docs | wc -l | tr -d ' ') file(s) changed"
 print "\nNext: review, then follow WORKFLOW.md to commit and push."
