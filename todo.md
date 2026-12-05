@@ -38,7 +38,7 @@ ln -s "$HOME/Library/Mobile Documents/com~apple~CloudDocs/BOX/Websites/website_t
 
 ## Housekeeping
 
-- [ ] Finish the move out of iCloud (see `AGENTS.md`).
+- [x] Move out of iCloud (done 2026-12-05).
 - [ ] Set up the Mac mini per `WORKFLOW.md`.
 - [ ] Update the PaperMod theme so the site builds with current Hugo
       (0.171 fails: `.org` content blocked, theme templates too old).
