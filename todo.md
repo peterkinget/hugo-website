@@ -1,3 +1,38 @@
+# To-do list (not published)
+
+Shared list for the owner and AI agents. Hugo only publishes `content/`,
+so this file is not on the website.
+
+## Reference material
+
+Saved web pages for future posts live in iCloud, not in git:
+`~/Library/Mobile Documents/com~apple~CloudDocs/BOX/Websites/website_todo/`
+
+`todo` in this folder is a local link to it (ignored by git). On a new Mac:
+
+```
+ln -s "$HOME/Library/Mobile Documents/com~apple~CloudDocs/BOX/Websites/website_todo" todo
+```
+
+## Content
+
 - add spectrum from Baradwaj
 - add spectrum MOSbius
 - add EnHants
+- [ ] Posts based on the material in `todo/` (may overlap with the items above):
+  - Columbia Engineering: "Technology from Columbia Engineering Powering
+    Collaborative Breakthroughs" (files 2_, 3_, 4_, and the undated
+    "Columbia University in the City of New York.pdf")
+  - IEEE Spectrum: "LHC's New Chip Tackles Radiation Challenges"
+    (check overlap with the existing CERN/LHC/ATLAS post)
+  - IEEE Spectrum: "Nanoscale Chip Design Enables Future 'Internet of Things'"
+
+## Housekeeping
+
+- [ ] Finish the move out of iCloud (see `AGENTS.md`).
+- [ ] Set up the Mac mini per `WORKFLOW.md`.
+- [ ] Update the PaperMod theme so the site builds with current Hugo
+      (0.171 fails: `.org` content blocked, theme templates too old).
+      Until then use the pinned Hugo 0.143.1 in `../bin/hugo`.
+- [ ] Later, optional: let GitHub Actions build and publish on push
+      (start from the unused `dot_github/workflows/hugo.yml`).

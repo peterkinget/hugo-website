@@ -1,2 +1,9 @@
 .DS_Store
 .hugo_build.lock
+
+# Hugo output (the live site is built into ../publish by publish.sh)
+public/
+resources/_gen/
+
+# Local link to the iCloud folder with reference material (see todo.md)
+todo
