@@ -16,6 +16,10 @@ ln -s "$HOME/Library/Mobile Documents/com~apple~CloudDocs/BOX/Websites/website_t
 
 ## Content
 
+- [ ] Update the biography (`content/biography/index.md`) for the new role:
+      MTS at Prometheus Industries, Inc. (San Francisco, CA), on leave from
+      Columbia. Both bio versions say "currently is the Bernard J. Lechner
+      Professor" (around lines 26 and 93).
 - add spectrum from Baradwaj
 - add spectrum MOSbius
 - add EnHants
