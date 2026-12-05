@@ -56,9 +56,12 @@ menu:
 #         
 params:
     author: Peter R. Kinget  # author & description for HTML META tags
-    description: "Bernard J. Lechner Professor of [Electrical Engineering](https://www.ee.columbia.edu) 
-               at [Columbia University in the City of New York](https://www.columbia.edu). 
-               His research focusses on the design of analog and RF integrated circuits 
+    # Plain text only (no markdown): shown by search engines and link previews.
+    # Keep in step with profileMode.subtitle below, which is the visible version.
+    description: "MTS at Prometheus Industries, Inc. in San Francisco, CA.
+               (On leave) Bernard J. Lechner Professor of Electrical Engineering
+               at Columbia University in the City of New York.
+               His research focusses on the design of analog and RF integrated circuits
                and the novel systems or applications they enable in communications, sensing, computation,
                and power management."
     # googleAnalyticsID: "G-XXXXX"
@@ -104,12 +107,13 @@ params:
     profileMode:
           enabled: true
           title: Peter R. Kinget
-          subtitle: "Bernard J. Lechner Professor of [Electrical Engineering](https://www.ee.columbia.edu) 
-               at [Columbia University in the City of New York](https://www.columbia.edu). 
-               His research focusses on the design of analog and RF integrated circuits 
+          subtitle: "MTS at [Prometheus Industries, Inc.](https://prometheus.co) in San Francisco, CA<br><br>
+               (on leave) Bernard J. Lechner Professor of [Electrical Engineering](https://www.ee.columbia.edu)
+               at [Columbia University in the City of New York](https://www.columbia.edu).
+               His research focusses on the design of analog and RF integrated circuits
                and the novel systems or applications they enable in communications, sensing, computation,
                and power management."
-          imageUrl: "images/photo_hat_2024.png"
+          imageUrl: "images/pk_avatar.jpg"
           imageWidth: 160
           imageHeight: 160
           buttons:
