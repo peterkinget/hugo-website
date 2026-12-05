@@ -1,0 +1,8 @@
+# Broken links that are already on the to-do list (todo.md).
+# check_build.py counts these but does not report them.
+# Remove a line once it is fixed.
+https://peterkinget.github.io/apple-touch-icon.png
+https://peterkinget.github.io/favicon-16x16.png
+https://peterkinget.github.io/favicon-32x32.png
+https://peterkinget.github.io/favicon.ico
+images/kinget_connecting_bits_to_life_2011.pdf
