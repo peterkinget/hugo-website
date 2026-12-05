@@ -38,25 +38,9 @@ Start sessions in `~/GitHub/peterkinget-website/` (its `CLAUDE.md` links here).
   case mismatches, files over 100 MB. Known issues: `scripts/known_issues.txt`.
 - `./check_live.sh [test]`: every sitemap page and home-page asset loads.
 
----
+## History
 
-## MIGRATION OUT OF ICLOUD (remove this section when done)
-
-Started 2026-12-05. Old iCloud folders (do not edit):
-`~/BOX/Websites/GitHub/hugo-website-2025` and `.../peterkinget.github.io`.
-
-Done: both repos cloned and compared (nothing missing; `todo/` PDFs moved to
-iCloud `BOX/Websites/website_todo`); Hugo 0.143.1 pinned; rebuild identical
-to live except the footer year (now fixed range 2022–2026); scripts and docs
-added.
-
-Remaining:
-1. Run `./publish.sh`; expect only footer/.nojekyll/.DS_Store changes in
-   `publish/` and a refilled `docs/` (its 180 files were removed by the old
-   routine's `mv docs/* ...` in commit 207f7ba).
-2. With the owner's OK: push `edit/`, check the test site rebuilds
-   (its last Pages build has been stuck since 2025-08-05).
-3. With the owner's OK: push `publish/`, run `./check_live.sh`.
-4. Delete branch `updating_atlas_post` on GitHub if merged into `main`.
-5. Rename both iCloud folders to `*_ARCHIVE_do_not_edit`.
-6. Set up the Mac mini per `WORKFLOW.md`.
+Moved out of iCloud on 2026-12-05. The old iCloud copies are kept read-only
+as `~/BOX/Websites/GitHub/hugo-website-2025_ARCHIVE_do_not_edit` and
+`.../peterkinget.github.io_ARCHIVE_do_not_edit`; do not edit them.
+Remaining setup (Mac mini) is in `todo.md`.
