@@ -6,8 +6,19 @@
     <description>Recent content in Posts on Peter R. Kinget</description>
     <generator>Hugo -- 0.143.1</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://peterkinget.github.io/hugo-website/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MOSbius Talks as IEEE SSCS Distinguished Lecturer</title>
+      <link>https://peterkinget.github.io/hugo-website/posts/20261229/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peterkinget.github.io/hugo-website/posts/20261229/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;cicc_talk_setup.jpg&#34; alt=&#34;&#34;  /&gt;
+
+&lt;small&gt;Photo: Ulkuhan Guler, at the &lt;a href=&#34;../20250415/&#34;&gt;CICC 2025&lt;/a&gt; keynote luncheon&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;My term as a Distinguished Lecturer of the &lt;a href=&#34;https://sscs.ieee.org&#34; target=&#34;_blank&#34;&gt;IEEE Solid-State Circuits Society&lt;/a&gt; comes to an end this month. Over the past two years I presented &lt;em&gt;&amp;ldquo;Circuit Labs at the Lunch Table with MOSbius&amp;rdquo;&lt;/em&gt; at universities, chapters, workshops and companies, from Baltimore to Istanbul. Most visits were in person, a few were online.&lt;/p&gt;
+&lt;p&gt;In the talk I show how &lt;a href=&#34;https://mosbius.org&#34; target=&#34;_blank&#34;&gt;MOSbius&lt;/a&gt; brings hands-on IC-style circuit labs to students anywhere: a chip with nMOS and pMOS building blocks, a breadboard, and an affordable USB lab instrument. Simulators and online material make it easy to learn circuit theory, but nothing beats measuring a real circuit and seeing it work.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The next advances made with ATLAS at the CERN LHC will be triggered by one Columbia chip and measured by another</title>
       <link>https://peterkinget.github.io/hugo-website/posts/20250726/</link>
